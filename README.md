@@ -42,13 +42,13 @@ The proposed future state introduces a governed onboarding workflow spanning int
 | **3. Full End-to-End Automation & Rules Orchestration** | High | High | High | Adds full automated risk tiering, SLA escalations, and broad automation across channels. *Target end-state after pilot validation.* |
 
 ## 5. Artifacts Created
-- **Business Requirements Document (BRD)** — `04_requirements/BRD.md` (Executive Alignment, Decision Trail, Functional/Non-Functional Requirements, Sourced Business Rules Catalogue, and Risk Register)
-- **Requirements Traceability Matrix (RTM)** — `04_requirements/RTM.md` (End-to-end mapping across Business Objectives, Business Rules, FRs, User Stories, and UAT Cases)
-- **Current and Future State Process Flows** — `02_current_state/current_state_process.md`, `03_future_state/future_state_process.md`
-- **Agile User Stories** — `05_user_stories/user_stories.md` (12 user stories with Gherkin acceptance criteria covering STP, RFI remediation, RBAC, and SLA escalations)
-- **UAT Test Cases** — `06_testing/uat_test_cases.md` (14 test cases covering happy paths, boundary scores, dual control, and API retries)
-- **Problem Statement** — `01_problem_statement/problem_statement.md`
-- **Diagrams** — `07_diagrams/` (Current-state, future-state, and system sequence diagrams)
+- **Business Requirements Document (BRD)** — `BRD.md` (Executive Alignment, Decision Trail, Functional/Non-Functional Requirements, Sourced Business Rules Catalogue, and Risk Register)
+- **Requirements Traceability Matrix (RTM)** — (End-to-end mapping across Business Objectives, Business Rules, FRs, User Stories, and UAT Cases)
+- **Current and Future State Process Flows** — `current_state_process.md`, `future_state_process.md`
+- **Agile User Stories** — `user_stories.md` (12 user stories with Gherkin acceptance criteria covering STP, RFI remediation, RBAC, and SLA escalations)
+- **UAT Test Cases** — `uat_test_cases.md` (14 test cases covering happy paths, boundary scores, dual control, and API retries)
+- **Problem Statement** — `problem_statement.md`
+- **Diagrams** — (Current-state, future-state, and system sequence diagrams)
 
 ## 6. Tools Used
 - **Business analysis and documentation:** Markdown
@@ -60,26 +60,26 @@ The proposed future state introduces a governed onboarding workflow spanning int
 Recruiters and stakeholders prefer visuals — below are the landscape-oriented process and integration diagrams included in `07_diagrams/`.
 
 ## 8. Current State
-![Current State](07_diagrams/current_state_process.png)
+![Current State](current_state_process.png)
 
 ## 9. Future State
-![Future State](07_diagrams/future_state_process.png)
+![Future State](future_state_process.png)
 
 ## 10. Additional Snapshots
-- **System Integration Sequence Diagram:** ![System Sequence Diagram](07_diagrams/system_sequence_diagram.png)
+- **System Integration Sequence Diagram:** ![System Sequence Diagram](system_sequence_diagram.png)
 - **BRD Excerpt (`04_requirements/BRD.md`):** Covers `FR-001`–`FR-010`, `NFR-001`–`NFR-006`, Business Rules (`BR-001`–`BR-011`), and Exception Governance (`EX-001`–`EX-008`).
 - **User Stories Excerpt (`05_user_stories/user_stories.md`):** Covers `US-001`–`US-012`, including customer RFI remediation and MLRO dual-control sign-off.
 
 ## 11. How to use this repo
-- Review `01_problem_statement/problem_statement.md` and `04_requirements/BRD.md` for business rationale, methodology transparency, rules, and exception handling.
-- Check `04_requirements/RTM.md` to trace every business objective down to functional requirements and UAT coverage.
-- Use `05_user_stories/user_stories.md` as the basis for sprint planning and backlog creation.
-- Use `06_testing/uat_test_cases.md` to validate acceptance criteria, boundary thresholds, and compliance controls during UAT.
-- Refer to `07_diagrams/` for visual walkthroughs of the As-Is, To-Be, and API integration flows.
+- Review `problem_statement.md` and `BRD.md` for business rationale, methodology transparency, rules, and exception handling.
+- Check to trace every business objective down to functional requirements and UAT coverage.
+- Use `user_stories.md` as the basis for sprint planning and backlog creation.
+- Use `uat_test_cases.md` to validate acceptance criteria, boundary thresholds, and compliance controls during UAT.
+- Refer to diagrams for visual walkthroughs of the As-Is, To-Be, and API integration flows.
 
 ## 12. Next steps
 - Add vendor POC evaluation scorecards and SLA benchmarks for IDV and KYC providers.
-- Expand `07_diagrams/` with an Entity-Relationship Diagram (ERD) for onboarding case and audit log tables.
+- Expand diagrams with an Entity-Relationship Diagram (ERD) for onboarding case and audit log tables.
 - Create a phased rollout roadmap and sprint release plan tied to the BRD and RTM.
 
 (End of README)
