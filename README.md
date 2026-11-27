@@ -53,7 +53,7 @@ The proposed future state introduces a governed onboarding workflow spanning int
 ## 6. Tools Used
 - **Business analysis and documentation:** Markdown
 - **Diagram tools:** Mermaid.js
-- **Implementation:** Third-party IDV/OCR & KYC/AML screening vendors, Core banking REST APIs
+- **Implementation:** Third-party IDV/OCR & KYC/AML screening integrations, Core Banking REST API provisioning
 - **Dev tools:**  VS Code
 
 ## 7. Process Flow Diagrams
